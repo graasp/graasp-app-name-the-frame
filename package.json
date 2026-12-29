@@ -15,7 +15,6 @@
     "@graasp/apps-query-client": "3.7.3",
     "@graasp/sdk": "4.35.0",
     "@graasp/stylis-plugin-rtl": "^2.2.0",
-    "@graasp/translations": "^1.40.0",
     "@graasp/ui": "5.4.7",
     "@mui/icons-material": "6.5.0",
     "@mui/lab": "6.0.0-dev.20240529-082515-213b5e33ab",
