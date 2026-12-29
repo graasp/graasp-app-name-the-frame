@@ -2,9 +2,8 @@ import { useEffect } from 'react';
 
 import { useLocalContext } from '@graasp/apps-query-client';
 import { Context } from '@graasp/sdk';
-import { DEFAULT_LANG } from '@graasp/translations';
 
-import i18n from '../../config/i18n';
+import i18n, { DEFAULT_LANG } from '../../config/i18n';
 import AnalyticsView from './AnalyticsView';
 import BuilderView from './BuilderView';
 import PlayerView from './PlayerView';
